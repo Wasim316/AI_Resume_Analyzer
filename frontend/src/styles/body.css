@@ -1,0 +1,215 @@
+/* .input-container{
+    height: 2rem;
+    margin: 1rem;
+    
+}
+
+.input-box{
+    display: flex;
+    
+}
+
+.input{
+    background-color: aliceblue;
+    height: 100%;
+    width: 40%;
+    margin-right: 1rem;
+}
+
+.button{
+    background-color: aliceblue;
+    height: 100%;
+}
+
+.textarea-box{
+    margin: 1rem;
+}
+
+.textarea-box-container-box{
+    background-color: white;
+    width: 30rem;
+    margin-top: 2rem;
+}
+
+.textarea{
+    background-color: red;
+    width: 40%;
+} */
+
+/* .body-box{
+    background-color: red;
+    height: 100vh;
+} */
+
+.input-container{
+    display: flex;
+    align-items: center;
+    margin: 0.5rem;
+}
+
+.textarea-box{
+    margin-left: 10rem;
+}
+.textarea-input{
+    /* margin-top: 2rem; */
+    width: 50vw;
+    background-color: rgb(196, 195, 195);
+    margin-right: 0.5rem;
+}
+
+.input{
+    background-color: rgb(226, 225, 225);
+    margin-right: 0.5rem;
+    width: 30vw;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1px solid black;
+}
+
+.button.button{
+    background-color: rgb(70, 70, 245);
+    padding: 0.3rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+    cursor: pointer;
+}
+.button:hover{
+    background-color: blue;
+}
+
+
+
+.result{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+/* .textarea{
+    margin-top: 2rem;
+    width: 50vw;
+    background-color: rgb(196, 195, 195);
+} */
+
+.match-score{
+    margin-top: 2rem;
+    /* width: 10rem; */
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    padding: 0.5rem;
+    height: fit-content;
+}
+
+.missing-skills{
+    margin-top: 2rem;
+    width: 20rem;
+    background-color: white;
+    /* margin-bottom: 1rem; */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+.item{
+    /* background-color: white; */
+    border: 1px solid black;
+    width: fit-content;
+    border-radius: 0.7rem;
+    padding: 0.3rem;
+    margin: 0.3rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border: none;
+}
+
+/* .missing-skills li{
+    margin-top: 1rem;
+    width: 10rem;
+    background-color: white;
+} */
+
+.matching-Skills{
+    margin-top: 2rem;
+    width: 20rem;
+    background-color: white;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+/* .matching-Skills li{
+    margin-top: 1rem;
+    width: 10rem;
+    background-color: white;
+} */
+
+.ATS_keyword_gaps{
+    margin-top: 2rem;
+    width: 20rem;
+    background-color: white;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+/* .ATS_keyword_gaps li{
+    margin-top: 1rem;
+    width: 10rem;
+    background-color: white;
+} */
+
+.Resume_improvement_suggestions{
+    margin-top: 2rem;
+    /* width: 25rem; */
+    background-color: white;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+.para{
+    background-color: white;
+    margin: 1rem;
+}
+
+/* .Resume_improvement_suggestions li{
+    margin-top: 1rem;
+    width: 25rem;
+    background-color: white;
+} */
+
+.Recommended_skills_section{
+    margin-top: 2rem;
+    width: 15rem;
+    background-color: white;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+/* .Recommended_skills_section li{
+    margin-top: 1rem;
+    width: 15rem;
+    background-color: white;
+} */
+
+.Suggested_projects_certifications{
+    margin-top: 2rem;
+    width: 15rem;
+    background-color: white;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+/* .Suggested_projects_certifications li{
+    margin-top: 1rem;
+    width: 15rem;
+    background-color: white;
+} */
+
+.Interview_readiness_assessment{
+    margin-top: 2rem;
+    /* width: 20rem; */
+    background-color: white;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+
+/* .Interview_readiness_assessment li{
+    margin-top: 1rem;
+    width: 20rem;
+    background-color: white;
+} */
